@@ -1,0 +1,32 @@
+{
+  "name": "radiology-viewer-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next": "^14.1.0",
+    "cornerstone-core": "^2.6.1",
+    "cornerstone-wado-image-loader": "^4.1.3",
+    "dicom-parser": "^1.8.13",
+    "@niivue/niivue": "^0.38.0",
+    "axios": "^1.6.5",
+    "swr": "^2.2.4",
+    "reactflow": "^11.10.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5",
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8",
+    "autoprefixer": "^10"
+  }
+}
